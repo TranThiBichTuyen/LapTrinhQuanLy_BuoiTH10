@@ -1,0 +1,1318 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Report xmlns="http://schemas.microsoft.com/sqlserver/reporting/2016/01/reportdefinition" xmlns:rd="http://schemas.microsoft.com/SQLServer/reporting/reportdesigner">
+  <AutoRefresh>0</AutoRefresh>
+  <DataSources>
+    <DataSource Name="QLBHDataSet">
+      <ConnectionProperties>
+        <DataProvider>System.Data.DataSet</DataProvider>
+        <ConnectString>/* Local Connection */</ConnectString>
+      </ConnectionProperties>
+      <rd:DataSourceID>6f852e8e-5bce-4958-b88b-5118f3866a87</rd:DataSourceID>
+    </DataSource>
+  </DataSources>
+  <DataSets>
+    <DataSet Name="DanhSachHoaDon_ChiTiet">
+      <Query>
+        <DataSourceName>QLBHDataSet</DataSourceName>
+        <CommandText>/* Local Query */</CommandText>
+      </Query>
+      <Fields>
+        <Field Name="ID">
+          <DataField>ID</DataField>
+          <rd:TypeName>System.Int32</rd:TypeName>
+        </Field>
+        <Field Name="HoaDonID">
+          <DataField>HoaDonID</DataField>
+          <rd:TypeName>System.Int32</rd:TypeName>
+        </Field>
+        <Field Name="SanPhamID">
+          <DataField>SanPhamID</DataField>
+          <rd:TypeName>System.Int32</rd:TypeName>
+        </Field>
+        <Field Name="TenSanPham">
+          <DataField>TenSanPham</DataField>
+          <rd:TypeName>System.String</rd:TypeName>
+        </Field>
+        <Field Name="SoLuongBan">
+          <DataField>SoLuongBan</DataField>
+          <rd:TypeName>System.Int16</rd:TypeName>
+        </Field>
+        <Field Name="DonGiaBan">
+          <DataField>DonGiaBan</DataField>
+          <rd:TypeName>System.Int32</rd:TypeName>
+        </Field>
+        <Field Name="ThanhTien">
+          <DataField>ThanhTien</DataField>
+          <rd:TypeName>System.Int32</rd:TypeName>
+        </Field>
+      </Fields>
+      <rd:DataSetInfo>
+        <rd:DataSetName>QLBHDataSet</rd:DataSetName>
+        <rd:SchemaPath>F:\LTQL_Nhan\QuanLyBanHang\QuanLyBanHang\Reports\QLBHDataSet.xsd</rd:SchemaPath>
+        <rd:TableName>DanhSachHoaDon_ChiTiet</rd:TableName>
+        <rd:TableAdapterFillMethod />
+        <rd:TableAdapterGetDataMethod />
+        <rd:TableAdapterName />
+      </rd:DataSetInfo>
+    </DataSet>
+  </DataSets>
+  <ReportSections>
+    <ReportSection>
+      <Body>
+        <ReportItems>
+          <Textbox Name="Textbox1">
+            <CanGrow>true</CanGrow>
+            <KeepTogether>true</KeepTogether>
+            <Paragraphs>
+              <Paragraph>
+                <TextRuns>
+                  <TextRun>
+                    <Value>CÔNG TY TNHH LAZY ANT</Value>
+                    <Style>
+                      <FontWeight>Bold</FontWeight>
+                    </Style>
+                  </TextRun>
+                </TextRuns>
+                <Style />
+              </Paragraph>
+            </Paragraphs>
+            <rd:DefaultName>Textbox1</rd:DefaultName>
+            <Top>0cm</Top>
+            <Left>0.27742cm</Left>
+            <Height>0.6cm</Height>
+            <Width>4.7225cm</Width>
+            <Style>
+              <Border>
+                <Style>None</Style>
+              </Border>
+              <PaddingLeft>2pt</PaddingLeft>
+              <PaddingRight>2pt</PaddingRight>
+              <PaddingTop>2pt</PaddingTop>
+              <PaddingBottom>2pt</PaddingBottom>
+            </Style>
+          </Textbox>
+          <Textbox Name="Textbox3">
+            <CanGrow>true</CanGrow>
+            <KeepTogether>true</KeepTogether>
+            <Paragraphs>
+              <Paragraph>
+                <TextRuns>
+                  <TextRun>
+                    <Value>CỘNG HOÀ XÃ HỘI CHỦ NGHĨA VIỆT NAM</Value>
+                    <Style>
+                      <FontFamily>Sitka Heading</FontFamily>
+                      <FontSize>12pt</FontSize>
+                      <FontWeight>Bold</FontWeight>
+                    </Style>
+                  </TextRun>
+                </TextRuns>
+                <Style>
+                  <TextAlign>Center</TextAlign>
+                </Style>
+              </Paragraph>
+              <Paragraph>
+                <TextRuns>
+                  <TextRun>
+                    <Value>Độc lập - Tự do - Hạnh phúc</Value>
+                    <Style>
+                      <FontFamily>Sitka Heading</FontFamily>
+                      <FontSize>12pt</FontSize>
+                      <FontWeight>Bold</FontWeight>
+                      <TextDecoration>Underline</TextDecoration>
+                    </Style>
+                  </TextRun>
+                </TextRuns>
+                <Style>
+                  <TextAlign>Center</TextAlign>
+                </Style>
+              </Paragraph>
+            </Paragraphs>
+            <rd:DefaultName>Textbox3</rd:DefaultName>
+            <Top>0cm</Top>
+            <Left>5.41245cm</Left>
+            <Height>1.4255cm</Height>
+            <Width>9.08283cm</Width>
+            <ZIndex>1</ZIndex>
+            <Style>
+              <Border>
+                <Style>None</Style>
+              </Border>
+              <PaddingLeft>2pt</PaddingLeft>
+              <PaddingRight>2pt</PaddingRight>
+              <PaddingTop>2pt</PaddingTop>
+              <PaddingBottom>2pt</PaddingBottom>
+            </Style>
+          </Textbox>
+          <Textbox Name="Textbox4">
+            <CanGrow>true</CanGrow>
+            <KeepTogether>true</KeepTogether>
+            <Paragraphs>
+              <Paragraph>
+                <TextRuns>
+                  <TextRun>
+                    <Value>HOÁ ĐƠN BÁN HÀNG</Value>
+                    <Style>
+                      <FontFamily>TIMEs New Roman</FontFamily>
+                      <FontSize>16pt</FontSize>
+                      <FontWeight>Bold</FontWeight>
+                    </Style>
+                  </TextRun>
+                </TextRuns>
+                <Style>
+                  <TextAlign>Center</TextAlign>
+                </Style>
+              </Paragraph>
+            </Paragraphs>
+            <rd:DefaultName>Textbox2</rd:DefaultName>
+            <Top>1.93364cm</Top>
+            <Left>5.41245cm</Left>
+            <Height>0.81167cm</Height>
+            <Width>9.08283cm</Width>
+            <ZIndex>2</ZIndex>
+            <Style>
+              <Border>
+                <Style>None</Style>
+              </Border>
+              <PaddingLeft>2pt</PaddingLeft>
+              <PaddingRight>2pt</PaddingRight>
+              <PaddingTop>2pt</PaddingTop>
+              <PaddingBottom>2pt</PaddingBottom>
+            </Style>
+          </Textbox>
+          <Textbox Name="Textbox5">
+            <CanGrow>true</CanGrow>
+            <KeepTogether>true</KeepTogether>
+            <Paragraphs>
+              <Paragraph>
+                <TextRuns>
+                  <TextRun>
+                    <Value>Đơn vị bán hàng: </Value>
+                    <Style>
+                      <FontWeight>Normal</FontWeight>
+                    </Style>
+                  </TextRun>
+                </TextRuns>
+                <Style />
+              </Paragraph>
+            </Paragraphs>
+            <rd:DefaultName>Textbox1</rd:DefaultName>
+            <Top>3.35181cm</Top>
+            <Left>0.90117cm</Left>
+            <Height>0.6cm</Height>
+            <Width>4.58558cm</Width>
+            <ZIndex>3</ZIndex>
+            <Style>
+              <Border>
+                <Style>None</Style>
+              </Border>
+              <PaddingLeft>2pt</PaddingLeft>
+              <PaddingRight>2pt</PaddingRight>
+              <PaddingTop>2pt</PaddingTop>
+              <PaddingBottom>2pt</PaddingBottom>
+            </Style>
+          </Textbox>
+          <Textbox Name="Textbox6">
+            <CanGrow>true</CanGrow>
+            <KeepTogether>true</KeepTogether>
+            <Paragraphs>
+              <Paragraph>
+                <TextRuns>
+                  <TextRun>
+                    <Value>Địa chỉ: </Value>
+                    <Style>
+                      <FontWeight>Normal</FontWeight>
+                    </Style>
+                  </TextRun>
+                </TextRuns>
+                <Style />
+              </Paragraph>
+            </Paragraphs>
+            <rd:DefaultName>Textbox1</rd:DefaultName>
+            <Top>4.05764cm</Top>
+            <Left>0.89555cm</Left>
+            <Height>0.6cm</Height>
+            <Width>4.59121cm</Width>
+            <ZIndex>4</ZIndex>
+            <Style>
+              <Border>
+                <Style>None</Style>
+              </Border>
+              <PaddingLeft>2pt</PaddingLeft>
+              <PaddingRight>2pt</PaddingRight>
+              <PaddingTop>2pt</PaddingTop>
+              <PaddingBottom>2pt</PaddingBottom>
+            </Style>
+          </Textbox>
+          <Textbox Name="Textbox7">
+            <CanGrow>true</CanGrow>
+            <KeepTogether>true</KeepTogether>
+            <Paragraphs>
+              <Paragraph>
+                <TextRuns>
+                  <TextRun>
+                    <Value>Mã số thuế: </Value>
+                    <Style>
+                      <FontWeight>Normal</FontWeight>
+                    </Style>
+                  </TextRun>
+                </TextRuns>
+                <Style />
+              </Paragraph>
+            </Paragraphs>
+            <rd:DefaultName>Textbox1</rd:DefaultName>
+            <Top>4.76347cm</Top>
+            <Left>0.89555cm</Left>
+            <Height>0.6cm</Height>
+            <Width>4.59121cm</Width>
+            <ZIndex>5</ZIndex>
+            <Style>
+              <Border>
+                <Style>None</Style>
+              </Border>
+              <PaddingLeft>2pt</PaddingLeft>
+              <PaddingRight>2pt</PaddingRight>
+              <PaddingTop>2pt</PaddingTop>
+              <PaddingBottom>2pt</PaddingBottom>
+            </Style>
+          </Textbox>
+          <Textbox Name="Textbox8">
+            <CanGrow>true</CanGrow>
+            <KeepTogether>true</KeepTogether>
+            <Paragraphs>
+              <Paragraph>
+                <TextRuns>
+                  <TextRun>
+                    <Value>Họ và tên người mua hàng: </Value>
+                    <Style>
+                      <FontWeight>Normal</FontWeight>
+                    </Style>
+                  </TextRun>
+                </TextRuns>
+                <Style />
+              </Paragraph>
+            </Paragraphs>
+            <rd:DefaultName>Textbox1</rd:DefaultName>
+            <Top>5.53986cm</Top>
+            <Left>0.90117cm</Left>
+            <Height>0.6cm</Height>
+            <Width>4.58558cm</Width>
+            <ZIndex>6</ZIndex>
+            <Style>
+              <Border>
+                <Style>None</Style>
+              </Border>
+              <PaddingLeft>2pt</PaddingLeft>
+              <PaddingRight>2pt</PaddingRight>
+              <PaddingTop>2pt</PaddingTop>
+              <PaddingBottom>2pt</PaddingBottom>
+            </Style>
+          </Textbox>
+          <Textbox Name="Textbox9">
+            <CanGrow>true</CanGrow>
+            <KeepTogether>true</KeepTogether>
+            <Paragraphs>
+              <Paragraph>
+                <TextRuns>
+                  <TextRun>
+                    <Value>Mã số thuế: </Value>
+                    <Style>
+                      <FontWeight>Normal</FontWeight>
+                    </Style>
+                  </TextRun>
+                </TextRuns>
+                <Style />
+              </Paragraph>
+            </Paragraphs>
+            <rd:DefaultName>Textbox1</rd:DefaultName>
+            <Top>7.09264cm</Top>
+            <Left>0.90117cm</Left>
+            <Height>0.6cm</Height>
+            <Width>4.58558cm</Width>
+            <ZIndex>7</ZIndex>
+            <Style>
+              <Border>
+                <Style>None</Style>
+              </Border>
+              <PaddingLeft>2pt</PaddingLeft>
+              <PaddingRight>2pt</PaddingRight>
+              <PaddingTop>2pt</PaddingTop>
+              <PaddingBottom>2pt</PaddingBottom>
+            </Style>
+          </Textbox>
+          <Textbox Name="Textbox10">
+            <CanGrow>true</CanGrow>
+            <KeepTogether>true</KeepTogether>
+            <Paragraphs>
+              <Paragraph>
+                <TextRuns>
+                  <TextRun>
+                    <Value>Địa chỉ: </Value>
+                    <Style>
+                      <FontWeight>Normal</FontWeight>
+                    </Style>
+                  </TextRun>
+                </TextRuns>
+                <Style />
+              </Paragraph>
+            </Paragraphs>
+            <rd:DefaultName>Textbox1</rd:DefaultName>
+            <Top>6.31625cm</Top>
+            <Left>0.90117cm</Left>
+            <Height>0.6cm</Height>
+            <Width>4.58558cm</Width>
+            <ZIndex>8</ZIndex>
+            <Style>
+              <Border>
+                <Style>None</Style>
+              </Border>
+              <PaddingLeft>2pt</PaddingLeft>
+              <PaddingRight>2pt</PaddingRight>
+              <PaddingTop>2pt</PaddingTop>
+              <PaddingBottom>2pt</PaddingBottom>
+            </Style>
+          </Textbox>
+          <Textbox Name="Textbox11">
+            <CanGrow>true</CanGrow>
+            <KeepTogether>true</KeepTogether>
+            <Paragraphs>
+              <Paragraph>
+                <TextRuns>
+                  <TextRun>
+                    <Value>=Parameters!NguoiBan_Ten.Value</Value>
+                    <Style>
+                      <FontWeight>Normal</FontWeight>
+                    </Style>
+                  </TextRun>
+                </TextRuns>
+                <Style />
+              </Paragraph>
+            </Paragraphs>
+            <rd:DefaultName>Textbox1</rd:DefaultName>
+            <Top>3.35181cm</Top>
+            <Left>7.92569cm</Left>
+            <Height>0.6cm</Height>
+            <Width>7.83959cm</Width>
+            <ZIndex>9</ZIndex>
+            <Style>
+              <Border>
+                <Style>None</Style>
+              </Border>
+              <PaddingLeft>2pt</PaddingLeft>
+              <PaddingRight>2pt</PaddingRight>
+              <PaddingTop>2pt</PaddingTop>
+              <PaddingBottom>2pt</PaddingBottom>
+            </Style>
+          </Textbox>
+          <Textbox Name="Textbox12">
+            <CanGrow>true</CanGrow>
+            <KeepTogether>true</KeepTogether>
+            <Paragraphs>
+              <Paragraph>
+                <TextRuns>
+                  <TextRun>
+                    <Value>=Parameters!NguoiBan_DiaChi.Value</Value>
+                    <Style>
+                      <FontWeight>Normal</FontWeight>
+                    </Style>
+                  </TextRun>
+                </TextRuns>
+                <Style />
+              </Paragraph>
+            </Paragraphs>
+            <rd:DefaultName>Textbox1</rd:DefaultName>
+            <Top>4.05764cm</Top>
+            <Left>7.92006cm</Left>
+            <Height>0.6cm</Height>
+            <Width>7.84522cm</Width>
+            <ZIndex>10</ZIndex>
+            <Style>
+              <Border>
+                <Style>None</Style>
+              </Border>
+              <PaddingLeft>2pt</PaddingLeft>
+              <PaddingRight>2pt</PaddingRight>
+              <PaddingTop>2pt</PaddingTop>
+              <PaddingBottom>2pt</PaddingBottom>
+            </Style>
+          </Textbox>
+          <Textbox Name="Textbox13">
+            <CanGrow>true</CanGrow>
+            <KeepTogether>true</KeepTogether>
+            <Paragraphs>
+              <Paragraph>
+                <TextRuns>
+                  <TextRun>
+                    <Value>=Parameters!NguoiBan_MaSoThue.Value</Value>
+                    <Style>
+                      <FontWeight>Normal</FontWeight>
+                    </Style>
+                  </TextRun>
+                </TextRuns>
+                <Style />
+              </Paragraph>
+            </Paragraphs>
+            <rd:DefaultName>Textbox1</rd:DefaultName>
+            <Top>4.7282cm</Top>
+            <Left>7.92569cm</Left>
+            <Height>0.6cm</Height>
+            <Width>7.83959cm</Width>
+            <ZIndex>11</ZIndex>
+            <Style>
+              <Border>
+                <Style>None</Style>
+              </Border>
+              <PaddingLeft>2pt</PaddingLeft>
+              <PaddingRight>2pt</PaddingRight>
+              <PaddingTop>2pt</PaddingTop>
+              <PaddingBottom>2pt</PaddingBottom>
+            </Style>
+          </Textbox>
+          <Textbox Name="Textbox14">
+            <CanGrow>true</CanGrow>
+            <KeepTogether>true</KeepTogether>
+            <Paragraphs>
+              <Paragraph>
+                <TextRuns>
+                  <TextRun>
+                    <Value>=Parameters!NguoiMua_Ten.Value</Value>
+                    <Style>
+                      <FontWeight>Normal</FontWeight>
+                    </Style>
+                  </TextRun>
+                </TextRuns>
+                <Style />
+              </Paragraph>
+            </Paragraphs>
+            <rd:DefaultName>Textbox1</rd:DefaultName>
+            <Top>5.53986cm</Top>
+            <Left>7.92569cm</Left>
+            <Height>0.6cm</Height>
+            <Width>7.83959cm</Width>
+            <ZIndex>12</ZIndex>
+            <Style>
+              <Border>
+                <Style>None</Style>
+              </Border>
+              <PaddingLeft>2pt</PaddingLeft>
+              <PaddingRight>2pt</PaddingRight>
+              <PaddingTop>2pt</PaddingTop>
+              <PaddingBottom>2pt</PaddingBottom>
+            </Style>
+          </Textbox>
+          <Textbox Name="Textbox15">
+            <CanGrow>true</CanGrow>
+            <KeepTogether>true</KeepTogether>
+            <Paragraphs>
+              <Paragraph>
+                <TextRuns>
+                  <TextRun>
+                    <Value xml:space="preserve"> </Value>
+                    <Style>
+                      <FontWeight>Normal</FontWeight>
+                    </Style>
+                  </TextRun>
+                  <TextRun>
+                    <Value>=Parameters!NguoiMua_MaSoThue.Value</Value>
+                    <Style>
+                      <FontWeight>Normal</FontWeight>
+                    </Style>
+                  </TextRun>
+                </TextRuns>
+                <Style />
+              </Paragraph>
+            </Paragraphs>
+            <rd:DefaultName>Textbox1</rd:DefaultName>
+            <Top>7.09264cm</Top>
+            <Left>7.92569cm</Left>
+            <Height>0.6cm</Height>
+            <Width>7.83959cm</Width>
+            <ZIndex>13</ZIndex>
+            <Style>
+              <Border>
+                <Style>None</Style>
+              </Border>
+              <PaddingLeft>2pt</PaddingLeft>
+              <PaddingRight>2pt</PaddingRight>
+              <PaddingTop>2pt</PaddingTop>
+              <PaddingBottom>2pt</PaddingBottom>
+            </Style>
+          </Textbox>
+          <Textbox Name="Textbox16">
+            <CanGrow>true</CanGrow>
+            <KeepTogether>true</KeepTogether>
+            <Paragraphs>
+              <Paragraph>
+                <TextRuns>
+                  <TextRun>
+                    <Value>=Parameters!NguoiMua_DiaChi.Value</Value>
+                    <Style>
+                      <FontWeight>Normal</FontWeight>
+                    </Style>
+                  </TextRun>
+                </TextRuns>
+                <Style />
+              </Paragraph>
+            </Paragraphs>
+            <rd:DefaultName>Textbox1</rd:DefaultName>
+            <Top>6.31625cm</Top>
+            <Left>7.92569cm</Left>
+            <Height>0.6cm</Height>
+            <Width>7.83959cm</Width>
+            <ZIndex>14</ZIndex>
+            <Style>
+              <Border>
+                <Style>None</Style>
+              </Border>
+              <PaddingLeft>2pt</PaddingLeft>
+              <PaddingRight>2pt</PaddingRight>
+              <PaddingTop>2pt</PaddingTop>
+              <PaddingBottom>2pt</PaddingBottom>
+            </Style>
+          </Textbox>
+          <Tablix Name="Tablix3">
+            <TablixBody>
+              <TablixColumns>
+                <TablixColumn>
+                  <Width>2.5cm</Width>
+                </TablixColumn>
+                <TablixColumn>
+                  <Width>3.81233cm</Width>
+                </TablixColumn>
+                <TablixColumn>
+                  <Width>3.30433cm</Width>
+                </TablixColumn>
+                <TablixColumn>
+                  <Width>2.5cm</Width>
+                </TablixColumn>
+                <TablixColumn>
+                  <Width>2.74745cm</Width>
+                </TablixColumn>
+              </TablixColumns>
+              <TablixRows>
+                <TablixRow>
+                  <Height>0.6cm</Height>
+                  <TablixCells>
+                    <TablixCell>
+                      <CellContents>
+                        <Textbox Name="Textbox43">
+                          <CanGrow>true</CanGrow>
+                          <KeepTogether>true</KeepTogether>
+                          <Paragraphs>
+                            <Paragraph>
+                              <TextRuns>
+                                <TextRun>
+                                  <Value>STT</Value>
+                                  <Style />
+                                </TextRun>
+                              </TextRuns>
+                              <Style>
+                                <TextAlign>Center</TextAlign>
+                              </Style>
+                            </Paragraph>
+                            <Paragraph>
+                              <TextRuns>
+                                <TextRun>
+                                  <Value />
+                                  <Style />
+                                </TextRun>
+                              </TextRuns>
+                              <Style />
+                            </Paragraph>
+                          </Paragraphs>
+                          <rd:DefaultName>Textbox43</rd:DefaultName>
+                          <Style>
+                            <Border>
+                              <Color>LightGrey</Color>
+                              <Style>Solid</Style>
+                            </Border>
+                            <PaddingLeft>2pt</PaddingLeft>
+                            <PaddingRight>2pt</PaddingRight>
+                            <PaddingTop>2pt</PaddingTop>
+                            <PaddingBottom>2pt</PaddingBottom>
+                          </Style>
+                        </Textbox>
+                      </CellContents>
+                    </TablixCell>
+                    <TablixCell>
+                      <CellContents>
+                        <Textbox Name="Textbox45">
+                          <CanGrow>true</CanGrow>
+                          <KeepTogether>true</KeepTogether>
+                          <Paragraphs>
+                            <Paragraph>
+                              <TextRuns>
+                                <TextRun>
+                                  <Value>Tên hàng hoá , dịch vụ</Value>
+                                  <Style />
+                                </TextRun>
+                              </TextRuns>
+                              <Style>
+                                <TextAlign>Center</TextAlign>
+                              </Style>
+                            </Paragraph>
+                          </Paragraphs>
+                          <rd:DefaultName>Textbox45</rd:DefaultName>
+                          <Style>
+                            <Border>
+                              <Color>LightGrey</Color>
+                              <Style>Solid</Style>
+                            </Border>
+                            <PaddingLeft>2pt</PaddingLeft>
+                            <PaddingRight>2pt</PaddingRight>
+                            <PaddingTop>2pt</PaddingTop>
+                            <PaddingBottom>2pt</PaddingBottom>
+                          </Style>
+                        </Textbox>
+                      </CellContents>
+                    </TablixCell>
+                    <TablixCell>
+                      <CellContents>
+                        <Textbox Name="Textbox47">
+                          <CanGrow>true</CanGrow>
+                          <KeepTogether>true</KeepTogether>
+                          <Paragraphs>
+                            <Paragraph>
+                              <TextRuns>
+                                <TextRun>
+                                  <Value>Số lượng</Value>
+                                  <Style />
+                                </TextRun>
+                              </TextRuns>
+                              <Style>
+                                <TextAlign>Center</TextAlign>
+                              </Style>
+                            </Paragraph>
+                          </Paragraphs>
+                          <rd:DefaultName>Textbox47</rd:DefaultName>
+                          <Style>
+                            <Border>
+                              <Color>LightGrey</Color>
+                              <Style>Solid</Style>
+                            </Border>
+                            <PaddingLeft>2pt</PaddingLeft>
+                            <PaddingRight>2pt</PaddingRight>
+                            <PaddingTop>2pt</PaddingTop>
+                            <PaddingBottom>2pt</PaddingBottom>
+                          </Style>
+                        </Textbox>
+                      </CellContents>
+                    </TablixCell>
+                    <TablixCell>
+                      <CellContents>
+                        <Textbox Name="Textbox19">
+                          <CanGrow>true</CanGrow>
+                          <KeepTogether>true</KeepTogether>
+                          <Paragraphs>
+                            <Paragraph>
+                              <TextRuns>
+                                <TextRun>
+                                  <Value>Đơn giá</Value>
+                                  <Style />
+                                </TextRun>
+                              </TextRuns>
+                              <Style>
+                                <TextAlign>Center</TextAlign>
+                              </Style>
+                            </Paragraph>
+                          </Paragraphs>
+                          <rd:DefaultName>Textbox19</rd:DefaultName>
+                          <Style>
+                            <Border>
+                              <Color>LightGrey</Color>
+                              <Style>Solid</Style>
+                            </Border>
+                            <PaddingLeft>2pt</PaddingLeft>
+                            <PaddingRight>2pt</PaddingRight>
+                            <PaddingTop>2pt</PaddingTop>
+                            <PaddingBottom>2pt</PaddingBottom>
+                          </Style>
+                        </Textbox>
+                      </CellContents>
+                    </TablixCell>
+                    <TablixCell>
+                      <CellContents>
+                        <Textbox Name="Textbox17">
+                          <CanGrow>true</CanGrow>
+                          <KeepTogether>true</KeepTogether>
+                          <Paragraphs>
+                            <Paragraph>
+                              <TextRuns>
+                                <TextRun>
+                                  <Value>Thành tiền</Value>
+                                  <Style />
+                                </TextRun>
+                              </TextRuns>
+                              <Style>
+                                <TextAlign>Center</TextAlign>
+                              </Style>
+                            </Paragraph>
+                          </Paragraphs>
+                          <rd:DefaultName>Textbox17</rd:DefaultName>
+                          <Style>
+                            <Border>
+                              <Color>LightGrey</Color>
+                              <Style>Solid</Style>
+                            </Border>
+                            <PaddingLeft>2pt</PaddingLeft>
+                            <PaddingRight>2pt</PaddingRight>
+                            <PaddingTop>2pt</PaddingTop>
+                            <PaddingBottom>2pt</PaddingBottom>
+                          </Style>
+                        </Textbox>
+                      </CellContents>
+                    </TablixCell>
+                  </TablixCells>
+                </TablixRow>
+                <TablixRow>
+                  <Height>0.6cm</Height>
+                  <TablixCells>
+                    <TablixCell>
+                      <CellContents>
+                        <Textbox Name="Textbox44">
+                          <CanGrow>true</CanGrow>
+                          <KeepTogether>true</KeepTogether>
+                          <Paragraphs>
+                            <Paragraph>
+                              <TextRuns>
+                                <TextRun>
+                                  <Value>=RowNumber(Nothing)</Value>
+                                  <Style />
+                                </TextRun>
+                              </TextRuns>
+                              <Style>
+                                <TextAlign>Center</TextAlign>
+                              </Style>
+                            </Paragraph>
+                          </Paragraphs>
+                          <rd:DefaultName>Textbox44</rd:DefaultName>
+                          <Style>
+                            <Border>
+                              <Color>LightGrey</Color>
+                              <Style>Solid</Style>
+                            </Border>
+                            <PaddingLeft>2pt</PaddingLeft>
+                            <PaddingRight>2pt</PaddingRight>
+                            <PaddingTop>2pt</PaddingTop>
+                            <PaddingBottom>2pt</PaddingBottom>
+                          </Style>
+                        </Textbox>
+                      </CellContents>
+                    </TablixCell>
+                    <TablixCell>
+                      <CellContents>
+                        <Textbox Name="TenSanPham">
+                          <CanGrow>true</CanGrow>
+                          <KeepTogether>true</KeepTogether>
+                          <Paragraphs>
+                            <Paragraph>
+                              <TextRuns>
+                                <TextRun>
+                                  <Value>=Fields!TenSanPham.Value</Value>
+                                  <Style />
+                                </TextRun>
+                              </TextRuns>
+                              <Style>
+                                <TextAlign>Center</TextAlign>
+                              </Style>
+                            </Paragraph>
+                          </Paragraphs>
+                          <rd:DefaultName>TenSanPham</rd:DefaultName>
+                          <Style>
+                            <Border>
+                              <Color>LightGrey</Color>
+                              <Style>Solid</Style>
+                            </Border>
+                            <PaddingLeft>2pt</PaddingLeft>
+                            <PaddingRight>2pt</PaddingRight>
+                            <PaddingTop>2pt</PaddingTop>
+                            <PaddingBottom>2pt</PaddingBottom>
+                          </Style>
+                        </Textbox>
+                      </CellContents>
+                    </TablixCell>
+                    <TablixCell>
+                      <CellContents>
+                        <Textbox Name="SoLuongBan">
+                          <CanGrow>true</CanGrow>
+                          <KeepTogether>true</KeepTogether>
+                          <Paragraphs>
+                            <Paragraph>
+                              <TextRuns>
+                                <TextRun>
+                                  <Value>=Fields!SoLuongBan.Value</Value>
+                                  <Style />
+                                </TextRun>
+                              </TextRuns>
+                              <Style>
+                                <TextAlign>Center</TextAlign>
+                              </Style>
+                            </Paragraph>
+                          </Paragraphs>
+                          <rd:DefaultName>SoLuongBan</rd:DefaultName>
+                          <Style>
+                            <Border>
+                              <Color>LightGrey</Color>
+                              <Style>Solid</Style>
+                            </Border>
+                            <PaddingLeft>2pt</PaddingLeft>
+                            <PaddingRight>2pt</PaddingRight>
+                            <PaddingTop>2pt</PaddingTop>
+                            <PaddingBottom>2pt</PaddingBottom>
+                          </Style>
+                        </Textbox>
+                      </CellContents>
+                    </TablixCell>
+                    <TablixCell>
+                      <CellContents>
+                        <Textbox Name="DonGiaBan">
+                          <CanGrow>true</CanGrow>
+                          <KeepTogether>true</KeepTogether>
+                          <Paragraphs>
+                            <Paragraph>
+                              <TextRuns>
+                                <TextRun>
+                                  <Value>=Fields!DonGiaBan.Value</Value>
+                                  <Style />
+                                </TextRun>
+                              </TextRuns>
+                              <Style>
+                                <TextAlign>Center</TextAlign>
+                              </Style>
+                            </Paragraph>
+                          </Paragraphs>
+                          <rd:DefaultName>DonGiaBan</rd:DefaultName>
+                          <Style>
+                            <Border>
+                              <Color>LightGrey</Color>
+                              <Style>Solid</Style>
+                            </Border>
+                            <PaddingLeft>2pt</PaddingLeft>
+                            <PaddingRight>2pt</PaddingRight>
+                            <PaddingTop>2pt</PaddingTop>
+                            <PaddingBottom>2pt</PaddingBottom>
+                          </Style>
+                        </Textbox>
+                      </CellContents>
+                    </TablixCell>
+                    <TablixCell>
+                      <CellContents>
+                        <Textbox Name="ThanhTien">
+                          <CanGrow>true</CanGrow>
+                          <KeepTogether>true</KeepTogether>
+                          <Paragraphs>
+                            <Paragraph>
+                              <TextRuns>
+                                <TextRun>
+                                  <Value>=Fields!SoLuongBan.Value * Fields!DonGiaBan.Value</Value>
+                                  <Style />
+                                </TextRun>
+                              </TextRuns>
+                              <Style>
+                                <TextAlign>Center</TextAlign>
+                              </Style>
+                            </Paragraph>
+                          </Paragraphs>
+                          <rd:DefaultName>ThanhTien</rd:DefaultName>
+                          <Style>
+                            <Border>
+                              <Color>LightGrey</Color>
+                              <Style>Solid</Style>
+                            </Border>
+                            <PaddingLeft>2pt</PaddingLeft>
+                            <PaddingRight>2pt</PaddingRight>
+                            <PaddingTop>2pt</PaddingTop>
+                            <PaddingBottom>2pt</PaddingBottom>
+                          </Style>
+                        </Textbox>
+                      </CellContents>
+                    </TablixCell>
+                  </TablixCells>
+                </TablixRow>
+                <TablixRow>
+                  <Height>0.6cm</Height>
+                  <TablixCells>
+                    <TablixCell>
+                      <CellContents>
+                        <Textbox Name="Textbox26">
+                          <CanGrow>true</CanGrow>
+                          <KeepTogether>true</KeepTogether>
+                          <Paragraphs>
+                            <Paragraph>
+                              <TextRuns>
+                                <TextRun>
+                                  <Value>Tổng cộng tiền thanh toán: </Value>
+                                  <Style />
+                                </TextRun>
+                              </TextRuns>
+                              <Style>
+                                <TextAlign>Center</TextAlign>
+                              </Style>
+                            </Paragraph>
+                          </Paragraphs>
+                          <rd:DefaultName>Textbox26</rd:DefaultName>
+                          <Style>
+                            <Border>
+                              <Color>LightGrey</Color>
+                              <Style>Solid</Style>
+                            </Border>
+                            <LeftBorder>
+                              <Style>Solid</Style>
+                            </LeftBorder>
+                            <PaddingLeft>2pt</PaddingLeft>
+                            <PaddingRight>2pt</PaddingRight>
+                            <PaddingTop>2pt</PaddingTop>
+                            <PaddingBottom>2pt</PaddingBottom>
+                          </Style>
+                        </Textbox>
+                        <ColSpan>4</ColSpan>
+                      </CellContents>
+                    </TablixCell>
+                    <TablixCell />
+                    <TablixCell />
+                    <TablixCell />
+                    <TablixCell>
+                      <CellContents>
+                        <Textbox Name="Textbox30">
+                          <CanGrow>true</CanGrow>
+                          <KeepTogether>true</KeepTogether>
+                          <Paragraphs>
+                            <Paragraph>
+                              <TextRuns>
+                                <TextRun>
+                                  <Value>=Sum(Fields!SoLuongBan.Value * Fields!DonGiaBan.Value)</Value>
+                                  <Style />
+                                </TextRun>
+                              </TextRuns>
+                              <Style>
+                                <TextAlign>Center</TextAlign>
+                              </Style>
+                            </Paragraph>
+                          </Paragraphs>
+                          <rd:DefaultName>Textbox30</rd:DefaultName>
+                          <Style>
+                            <Border>
+                              <Color>LightGrey</Color>
+                              <Style>None</Style>
+                            </Border>
+                            <PaddingLeft>2pt</PaddingLeft>
+                            <PaddingRight>2pt</PaddingRight>
+                            <PaddingTop>2pt</PaddingTop>
+                            <PaddingBottom>2pt</PaddingBottom>
+                          </Style>
+                        </Textbox>
+                        <rd:Selected>true</rd:Selected>
+                      </CellContents>
+                    </TablixCell>
+                  </TablixCells>
+                </TablixRow>
+              </TablixRows>
+            </TablixBody>
+            <TablixColumnHierarchy>
+              <TablixMembers>
+                <TablixMember />
+                <TablixMember />
+                <TablixMember />
+                <TablixMember />
+                <TablixMember />
+              </TablixMembers>
+            </TablixColumnHierarchy>
+            <TablixRowHierarchy>
+              <TablixMembers>
+                <TablixMember>
+                  <KeepWithGroup>After</KeepWithGroup>
+                </TablixMember>
+                <TablixMember>
+                  <Group Name="Details" />
+                  <TablixMembers>
+                    <TablixMember />
+                    <TablixMember />
+                  </TablixMembers>
+                </TablixMember>
+              </TablixMembers>
+            </TablixRowHierarchy>
+            <DataSetName>DanhSachHoaDon_ChiTiet</DataSetName>
+            <Top>8.35237cm</Top>
+            <Left>0.90117cm</Left>
+            <Height>1.8cm</Height>
+            <Width>14.86411cm</Width>
+            <ZIndex>15</ZIndex>
+            <Style>
+              <Border>
+                <Style>None</Style>
+              </Border>
+            </Style>
+          </Tablix>
+          <Image Name="Image1">
+            <Source>Embedded</Source>
+            <Value>ant</Value>
+            <Sizing>FitProportional</Sizing>
+            <Top>1.24531cm</Top>
+            <Left>1.90117cm</Left>
+            <Height>1.5cm</Height>
+            <Width>1.5cm</Width>
+            <ZIndex>16</ZIndex>
+            <Style>
+              <Border>
+                <Style>None</Style>
+              </Border>
+            </Style>
+          </Image>
+          <Textbox Name="Textbox18">
+            <CanGrow>true</CanGrow>
+            <KeepTogether>true</KeepTogether>
+            <Paragraphs>
+              <Paragraph>
+                <TextRuns>
+                  <TextRun>
+                    <Value>Người mua hàng</Value>
+                    <Style>
+                      <FontFamily>times New Roman</FontFamily>
+                      <FontSize>14pt</FontSize>
+                      <FontWeight>Bold</FontWeight>
+                    </Style>
+                  </TextRun>
+                </TextRuns>
+                <Style>
+                  <TextAlign>Center</TextAlign>
+                </Style>
+              </Paragraph>
+              <Paragraph>
+                <TextRuns>
+                  <TextRun>
+                    <Value>(Ký và ghi rõ họ tên)</Value>
+                    <Style>
+                      <FontFamily>times New Roman</FontFamily>
+                      <FontSize>11pt</FontSize>
+                      <FontWeight>Normal</FontWeight>
+                    </Style>
+                  </TextRun>
+                </TextRuns>
+                <Style>
+                  <TextAlign>Center</TextAlign>
+                </Style>
+              </Paragraph>
+            </Paragraphs>
+            <rd:DefaultName>Textbox1</rd:DefaultName>
+            <Top>10.40313cm</Top>
+            <Left>0.90117cm</Left>
+            <Height>1.06804cm</Height>
+            <Width>6.905cm</Width>
+            <ZIndex>17</ZIndex>
+            <Style>
+              <Border>
+                <Style>None</Style>
+              </Border>
+              <PaddingLeft>2pt</PaddingLeft>
+              <PaddingRight>2pt</PaddingRight>
+              <PaddingTop>2pt</PaddingTop>
+              <PaddingBottom>2pt</PaddingBottom>
+            </Style>
+          </Textbox>
+          <Textbox Name="Textbox20">
+            <CanGrow>true</CanGrow>
+            <KeepTogether>true</KeepTogether>
+            <Paragraphs>
+              <Paragraph>
+                <TextRuns>
+                  <TextRun>
+                    <Value>Người bán hàng</Value>
+                    <Style>
+                      <FontFamily>times New Roman</FontFamily>
+                      <FontSize>14pt</FontSize>
+                      <FontWeight>Bold</FontWeight>
+                    </Style>
+                  </TextRun>
+                </TextRuns>
+                <Style>
+                  <TextAlign>Center</TextAlign>
+                </Style>
+              </Paragraph>
+              <Paragraph>
+                <TextRuns>
+                  <TextRun>
+                    <Value>(Ký và ghi rõ họ tên)</Value>
+                    <Style>
+                      <FontFamily>times New Roman</FontFamily>
+                      <FontSize>11pt</FontSize>
+                      <FontWeight>Normal</FontWeight>
+                    </Style>
+                  </TextRun>
+                </TextRuns>
+                <Style>
+                  <TextAlign>Center</TextAlign>
+                </Style>
+              </Paragraph>
+            </Paragraphs>
+            <rd:DefaultName>Textbox1</rd:DefaultName>
+            <Top>10.40313cm</Top>
+            <Left>8.84567cm</Left>
+            <Height>1.06804cm</Height>
+            <Width>6.91961cm</Width>
+            <ZIndex>18</ZIndex>
+            <Style>
+              <Border>
+                <Style>None</Style>
+              </Border>
+              <PaddingLeft>2pt</PaddingLeft>
+              <PaddingRight>2pt</PaddingRight>
+              <PaddingTop>2pt</PaddingTop>
+              <PaddingBottom>2pt</PaddingBottom>
+            </Style>
+          </Textbox>
+        </ReportItems>
+        <Height>11.78867cm</Height>
+        <Style />
+      </Body>
+      <Width>20.38901cm</Width>
+      <Page>
+        <PageHeight>29.7cm</PageHeight>
+        <PageWidth>21cm</PageWidth>
+        <LeftMargin>2cm</LeftMargin>
+        <RightMargin>1.5cm</RightMargin>
+        <TopMargin>1.5cm</TopMargin>
+        <BottomMargin>1.5cm</BottomMargin>
+        <ColumnSpacing>1.27cm</ColumnSpacing>
+        <Style />
+      </Page>
+    </ReportSection>
+  </ReportSections>
+  <ReportParameters>
+    <ReportParameter Name="NgayLap">
+      <DataType>String</DataType>
+      <Nullable>true</Nullable>
+      <AllowBlank>true</AllowBlank>
+      <Prompt>ReportParameter1</Prompt>
+    </ReportParameter>
+    <ReportParameter Name="NguoiMua_Ten">
+      <DataType>String</DataType>
+      <Nullable>true</Nullable>
+      <AllowBlank>true</AllowBlank>
+      <Prompt>ReportParameter1</Prompt>
+    </ReportParameter>
+    <ReportParameter Name="NguoiMua_DiaChi">
+      <DataType>String</DataType>
+      <Nullable>true</Nullable>
+      <AllowBlank>true</AllowBlank>
+      <Prompt>ReportParameter1</Prompt>
+    </ReportParameter>
+    <ReportParameter Name="NguoiMua_MaSoThue">
+      <DataType>String</DataType>
+      <Nullable>true</Nullable>
+      <AllowBlank>true</AllowBlank>
+      <Prompt>ReportParameter1</Prompt>
+    </ReportParameter>
+    <ReportParameter Name="NguoiBan_Ten">
+      <DataType>String</DataType>
+      <Nullable>true</Nullable>
+      <AllowBlank>true</AllowBlank>
+      <Prompt>ReportParameter1</Prompt>
+    </ReportParameter>
+    <ReportParameter Name="NguoiBan_DiaChi">
+      <DataType>String</DataType>
+      <Nullable>true</Nullable>
+      <AllowBlank>true</AllowBlank>
+      <Prompt>ReportParameter1</Prompt>
+    </ReportParameter>
+    <ReportParameter Name="NguoiBan_MaSoThue">
+      <DataType>String</DataType>
+      <Nullable>true</Nullable>
+      <AllowBlank>true</AllowBlank>
+      <Prompt>ReportParameter1</Prompt>
+    </ReportParameter>
+    <ReportParameter Name="TongTien">
+      <DataType>String</DataType>
+      <Nullable>true</Nullable>
+      <AllowBlank>true</AllowBlank>
+      <Prompt>ReportParameter1</Prompt>
+    </ReportParameter>
+  </ReportParameters>
+  <ReportParametersLayout>
+    <GridLayoutDefinition>
+      <NumberOfColumns>4</NumberOfColumns>
+      <NumberOfRows>2</NumberOfRows>
+      <CellDefinitions>
+        <CellDefinition>
+          <ColumnIndex>0</ColumnIndex>
+          <RowIndex>0</RowIndex>
+          <ParameterName>NgayLap</ParameterName>
+        </CellDefinition>
+        <CellDefinition>
+          <ColumnIndex>1</ColumnIndex>
+          <RowIndex>0</RowIndex>
+          <ParameterName>NguoiMua_Ten</ParameterName>
+        </CellDefinition>
+        <CellDefinition>
+          <ColumnIndex>2</ColumnIndex>
+          <RowIndex>0</RowIndex>
+          <ParameterName>NguoiMua_DiaChi</ParameterName>
+        </CellDefinition>
+        <CellDefinition>
+          <ColumnIndex>3</ColumnIndex>
+          <RowIndex>0</RowIndex>
+          <ParameterName>NguoiMua_MaSoThue</ParameterName>
+        </CellDefinition>
+        <CellDefinition>
+          <ColumnIndex>0</ColumnIndex>
+          <RowIndex>1</RowIndex>
+          <ParameterName>NguoiBan_Ten</ParameterName>
+        </CellDefinition>
+        <CellDefinition>
+          <ColumnIndex>1</ColumnIndex>
+          <RowIndex>1</RowIndex>
+          <ParameterName>NguoiBan_DiaChi</ParameterName>
+        </CellDefinition>
+        <CellDefinition>
+          <ColumnIndex>2</ColumnIndex>
+          <RowIndex>1</RowIndex>
+          <ParameterName>NguoiBan_MaSoThue</ParameterName>
+        </CellDefinition>
+        <CellDefinition>
+          <ColumnIndex>3</ColumnIndex>
+          <RowIndex>1</RowIndex>
+          <ParameterName>TongTien</ParameterName>
+        </CellDefinition>
+      </CellDefinitions>
+    </GridLayoutDefinition>
+  </ReportParametersLayout>
+  <EmbeddedImages>
+    <EmbeddedImage Name="ant">
+      <MIMEType>image/png</MIMEType>
+      <ImageData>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</ImageData>
+    </EmbeddedImage>
+  </EmbeddedImages>
+  <rd:ReportUnitType>Cm</rd:ReportUnitType>
+  <rd:ReportID>3ef0f94f-b718-4b40-9839-b25ee56bb92f</rd:ReportID>
+</Report>
